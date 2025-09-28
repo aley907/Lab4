@@ -1,0 +1,11 @@
+Enter words separated by a space ending with the word quit:
+smooth 
+smooth does not work
+jazz 
+jazz does not work
+potato 
+potato works
+chips 
+chips does not work
+quit
+Enter yes to process another line? no

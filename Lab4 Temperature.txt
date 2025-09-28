@@ -1,0 +1,15 @@
+Enter temperature followed by a space and then C or F: 100 V
+Invalid unit. Please enter C or F.
+Do you want to compute another temperature? (y/n): F
+Enter temperature followed by a space and then C or F: 100 V
+Invalid unit. Please enter C or F.
+Do you want to compute another temperature? (y/n): y
+Enter temperature followed by a space and then C or F: 100 F
+37.8 C
+Do you want to compute another temperature? (y/n): y
+Enter temperature followed by a space and then C or F: 212 F
+100.0 C
+Do you want to compute another temperature? (y/n): y
+Enter temperature followed by a space and then C or F: 0 C
+32.0 F
+Do you want to compute another temperature? (y/n): 

@@ -1,0 +1,12 @@
+Enter max width for stars: 8
+
+Diamond Pattern (Max Width: 9)
+    *
+   ***
+  *****
+ *******
+*********
+ *******
+  *****
+   ***
+    *

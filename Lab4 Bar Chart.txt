@@ -1,0 +1,8 @@
+Number 1 is: 741
+Number 2 is: 164
+Number 3 is: 126
+
+NUMBER BAR CHART
+Number 1: *******
+Number 2: *
+Number 3: *
